@@ -58,7 +58,7 @@ main [data-testid="chatgpt-citation"] {
    and lets transcript content occupy the full available width.
    ========================================================= */
 
-main [class*="transcriptContent"] {
+main [data-thread-user-message-navigation-content] {
   max-width: none !important;
   width: 100% !important;
   margin-inline: 0 !important;
